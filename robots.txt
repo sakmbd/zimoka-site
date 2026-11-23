@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sakmbd.github.io/snapbit-site/sitemap.xml
+Sitemap: https://zimoka.com/sitemap.xml
