@@ -19,12 +19,12 @@
 <meta property="og:image" content="https://zimoka.com/assets/img/01-zimoka-overview.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="The Zimoka popup with the Capture, Color, Text and More Tools sections">
+<meta property="og:image:alt" content="The Zimoka popup with the Capture, Color and More Tools sections">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Privacy Policy | Zimoka – Screenshot &amp; Productivity Toolkit">
 <meta name="twitter:description" content="Zimoka processes everything locally in your browser. It does not upload, sell or share your data.">
 <meta name="twitter:image" content="https://zimoka.com/assets/img/01-zimoka-overview.png">
-<meta name="twitter:image:alt" content="The Zimoka popup with the Capture, Color, Text and More Tools sections">
+<meta name="twitter:image:alt" content="The Zimoka popup with the Capture, Color and More Tools sections">
 <meta name="application-name" content="Zimoka">
 <link rel="stylesheet" href="../assets/site.css">
 </head>
@@ -50,75 +50,190 @@
   <div class="wrap">
     <article>
       <h1>Zimoka Privacy Policy</h1>
-      <p class="updated">Last updated: 3 December 2026</p>
+      <p class="updated">Last updated: 12 December 2026</p>
 
-      <p>Zimoka – Screenshot &amp; Productivity Toolkit (“Zimoka”) is a free Chrome extension that helps you capture, create and reuse screen, page and media content: screenshots, page annotation, an image editor, screen and audio recorders, audio and video editors, a color picker, a text case converter and a diff checker. This policy explains what data Zimoka handles and what happens to it.</p>
-
+      <p>Zimoka – Screenshot &amp; Productivity Toolkit (“Zimoka”) is a free Chrome extension that helps you capture, create and reuse screen, page and
+      media content: screenshots, page annotation, an image editor, screen and audio recorders,
+      audio and video editors, a color picker, a text case converter, a diff checker, a code
+      formatter, a drawing and diagram tool, a Markdown preview, a JSON viewer and
+      Picture-in-Picture. This policy explains what data Zimoka handles and what happens to it.</p>
       <h2>Summary</h2>
       <ul>
-        <li>Zimoka processes everything <strong>locally in your browser</strong>.</li>
-        <li>Zimoka <strong>does not upload, sell or share</strong> your data, and sends nothing to any server.</li>
-        <li>Zimoka has <strong>no analytics, tracking, ads or accounts</strong>.</li>
+      <li>Zimoka processes everything <strong>locally in your browser</strong>.</li>
+      <li>Zimoka <strong>does not upload, sell or share</strong> your data, and sends nothing to any server.</li>
+      <li>Zimoka has <strong>no analytics, tracking, ads or accounts</strong>.</li>
       </ul>
-
       <h2>Data Zimoka handles</h2>
       <p>Zimoka handles data only when you start one of its tools:</p>
       <div class="table-scroll">
-        <table>
-          <thead><tr><th scope="col">Tool</th><th scope="col">What it handles</th><th scope="col">Where it goes</th></tr></thead>
-          <tbody>
-            <tr><td>Screenshots</td><td>An image of the tab you are on (visible area, a selected area, or the full page)</td><td>Shown in the extension; your latest screenshot is stored in the extension's local storage (IndexedDB) on your device</td></tr>
-            <tr><td>Annotate Page</td><td>The marks you draw on the page you are on, and a screenshot of that page when you click Done</td><td>The marks exist only on that page until you finish; the screenshot opens in the image editor</td></tr>
-            <tr><td>Image editor</td><td>Screenshots you edit, and image files you open, paste or drop</td><td>Editor copies are stored locally on your device</td></tr>
-            <tr><td>Screen recorder</td><td>The tab, window or screen you choose in Chrome's share dialog, plus tab or system audio and your microphone if you enable them</td><td>Your latest recording is stored locally on your device</td></tr>
-            <tr><td>Audio recorder</td><td>Your microphone, or the tab or system sound you choose in Chrome's share dialog</td><td>Your latest audio recording is stored locally on your device</td></tr>
-            <tr><td>Audio editor / video editor</td><td>Your recordings and the audio and video files you open</td><td>Processed in the extension; copies handed to an editor and your editor projects are stored locally on your device</td></tr>
-            <tr><td>Color picker</td><td>The color value of the pixel you click</td><td>Shown in the extension and copied to your clipboard</td></tr>
-            <tr><td>Text case converter</td><td>Text you type or paste, or text you select on a page and send with "Convert case with Zimoka"</td><td>Converted in the extension; passed to the popup through temporary in-memory session storage</td></tr>
-            <tr><td>Diff checker</td><td>The two texts you type or paste</td><td>Compared in the extension's tab; not stored</td></tr>
-          </tbody>
-        </table>
+      <table>
+      <thead>
+      <tr>
+      <th scope="col">Tool</th>
+      <th scope="col">What it handles</th>
+      <th scope="col">Where it goes</th>
+      </tr>
+      </thead>
+      <tbody><tr>
+      <td>Screenshots</td>
+      <td>An image of the tab you are on (visible area, a selected area, or the full page)</td>
+      <td>Shown in the extension; your latest screenshot is stored in the extension&#39;s local storage (IndexedDB) on your device</td>
+      </tr>
+      <tr>
+      <td>Annotate Page</td>
+      <td>The marks you draw on the page you are on, and a screenshot of that page when you click Done</td>
+      <td>The marks exist only on that page until you finish; the screenshot opens in the image editor</td>
+      </tr>
+      <tr>
+      <td>Image editor</td>
+      <td>Screenshots you edit, and image files you open, paste or drop</td>
+      <td>Editor copies are stored locally on your device</td>
+      </tr>
+      <tr>
+      <td>Screen recorder</td>
+      <td>The tab, window or screen you choose in Chrome&#39;s share dialog, plus tab or system audio and your microphone if you enable them</td>
+      <td>Your latest recording is stored locally on your device</td>
+      </tr>
+      <tr>
+      <td>Audio recorder</td>
+      <td>Your microphone, or the tab or system sound you choose in Chrome&#39;s share dialog</td>
+      <td>Your latest audio recording is stored locally on your device</td>
+      </tr>
+      <tr>
+      <td>Audio editor / video editor</td>
+      <td>Your recordings and the audio and video files you open</td>
+      <td>Processed in the extension; copies handed to an editor and your editor projects are stored locally on your device</td>
+      </tr>
+      <tr>
+      <td>Color picker</td>
+      <td>The color value of the pixel you click</td>
+      <td>Shown in the extension and copied to your clipboard; the last picked color is kept for the browser session</td>
+      </tr>
+      <tr>
+      <td>Text case converter</td>
+      <td>Text you type or paste, or text you select on a page and send with &quot;Convert case with Zimoka&quot;</td>
+      <td>Converted in the extension; passed to the popup through temporary in-memory session storage</td>
+      </tr>
+      <tr>
+      <td>Diff checker</td>
+      <td>The two texts you type or paste</td>
+      <td>Compared in the extension&#39;s tab; not stored</td>
+      </tr>
+      <tr>
+      <td>Formatter</td>
+      <td>The HTML, JSON or JavaScript you type, paste or open from a file</td>
+      <td>Formatted in the extension&#39;s tab; not stored</td>
+      </tr>
+      <tr>
+      <td>Draw</td>
+      <td>The drawings and diagrams you make, images you insert into them, and drawing files (JSON) you open</td>
+      <td>Your drawings and their images are stored locally on your device</td>
+      </tr>
+      <tr>
+      <td>Markdown Preview</td>
+      <td>The Markdown you type, paste or open from a file</td>
+      <td>Rendered in the extension&#39;s tab; not stored (only the editor / preview split position is remembered)</td>
+      </tr>
+      <tr>
+      <td>JSON Viewer</td>
+      <td>JSON responses you open in a tab, only while you have turned the JSON Viewer on</td>
+      <td>Shown as a tree in that tab; not stored or sent</td>
+      </tr>
+      <tr>
+      <td>Picture-in-Picture</td>
+      <td>The videos of the tab you use it on (their size, play state and a small thumbnail to choose from)</td>
+      <td>Used in the extension&#39;s popup to start Chrome&#39;s own Picture-in-Picture; not stored</td>
+      </tr>
+      </tbody></table>
       </div>
-      <p>Zimoka cannot read web pages in the background. It has no access to a page until you click its toolbar icon or its right-click menu item on that page, and that access is temporary.</p>
-
+      <p>Zimoka cannot read web pages in the background. It has no access to a page until you click
+      its toolbar icon, its right-click menu item or its keyboard shortcut on that page, and that
+      access is temporary. Two optional exceptions, each asked for by Chrome&#39;s own prompt and
+      removable at any time:</p>
+      <ul>
+      <li><strong>JSON Viewer</strong> (off by default): when you turn <strong>Beautify JSON API responses</strong> on, Chrome
+      asks to let Zimoka &quot;read and change all your data on all websites&quot;. While it is on, Zimoka
+      checks only the type of each page you open, and only JSON responses are shown in its viewer;
+      the response stays in that tab. Turning it off removes this access.</li>
+      <li><strong>Picture-in-Picture for a video player embedded from another site</strong>: <strong>Allow</strong> asks Chrome
+      for access to that one site only, so Zimoka can float the player&#39;s video.</li>
+      </ul>
       <h2>Storage and deletion</h2>
       <ul>
-        <li><strong>Latest screenshot</strong>: kept until you delete it, take a new screenshot, or open the Capture tool after it has expired (30 minutes, or after the browser or extension restarts).</li>
-        <li><strong>Editor copies</strong> (images, audio and video handed to an editor): expire after 24 hours; <strong>Clear Image</strong> deletes an image copy immediately.</li>
-        <li><strong>Latest screen recording and latest audio recording</strong>: kept until a new recording of the same kind replaces it or you delete it in the popup.</li>
-        <li><strong>Editor projects</strong> (Audio Editor and Video Editor): kept until you delete them from the project list.</li>
-        <li><strong>Settings</strong>: the recorders' audio source choices, and the Video Editor's panel sizes and snapping setting.</li>
-        <li><strong>Session data</strong> (screenshot progress, recorder status, the video playback position, and selected text being passed to the popup) lives in Chrome's in-memory session storage and is cleared when the browser closes.</li>
-        <li>Removing the extension removes the data Chrome stores for it.</li>
+      <li><strong>Latest screenshot</strong>: kept until you delete it, take a new screenshot, or open the Capture
+      tool after it has expired (30 minutes, or after the browser or extension restarts).</li>
+      <li><strong>Editor copies</strong> (images, audio and video handed to an editor): expire after 24 hours;
+      <strong>Clear Image</strong> deletes an image copy immediately.</li>
+      <li><strong>Latest screen recording and latest audio recording</strong>: kept until a new recording of the
+      same kind replaces it or you delete it in the popup.</li>
+      <li><strong>Editor projects</strong> (Audio Editor and Video Editor): kept until you delete them from the
+      project list.</li>
+      <li><strong>Drawings</strong> (Draw): saved automatically as you draw and kept until you delete them from
+      Draw&#39;s list of drawings, together with the images inserted in them (an image no drawing
+      uses any more is removed a day later); Draw also remembers which drawing was open last.
+      Exported drawing files include the drawing&#39;s images.</li>
+      <li><strong>Settings</strong>: the recorders&#39; audio source choices, the Video Editor&#39;s panel sizes and
+      snapping setting, whether the JSON Viewer is on, and the Markdown Preview&#39;s editor / preview
+      split position.</li>
+      <li><strong>Session data</strong> (screenshot progress, recorder status, the video playback position, the
+      last picked color, selected text being passed to the popup, and a Picture-in-Picture
+      request from the keyboard shortcut or right-click menu waiting for the popup, kept at most
+      one minute) lives in Chrome&#39;s in-memory session storage and is cleared when the browser
+      closes.</li>
+      <li>Removing the extension removes the data Chrome stores for it.</li>
       </ul>
-      <p>Files you download or save (PNG, JPEG, WebM, MP4, MP3, WAV and <code>.zimoka</code> project files) and content you copy are saved by your browser and operating system, not by Zimoka.</p>
-
+      <p>Files you download or save (PNG, JPEG, WebM, MP4, MP3, WAV, <code>.zimoka</code> project files,
+      <code>.zimoka-drawing.json</code> drawing files, Markdown files and formatted code) and
+      content you copy are saved by your browser and operating system, not by Zimoka.</p>
       <h2>Permissions</h2>
       <div class="table-scroll">
-        <table>
-          <thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead>
-          <tbody>
-            <tr><td>activeTab</td><td>Temporary access to the tab you use Zimoka on, after you click its icon or menu item</td></tr>
-            <tr><td>scripting</td><td>Runs Zimoka's own code in that tab for area selection, full-page capture, page annotation, the recording countdown and reading selected text</td></tr>
-            <tr><td>contextMenus</td><td>The "Convert case with Zimoka" right-click item</td></tr>
-            <tr><td>storage</td><td>Temporary session state and your recorder and Video Editor settings</td></tr>
-            <tr><td>offscreen</td><td>Lets screen and audio recording continue after the popup closes</td></tr>
-          </tbody>
-        </table>
+      <table>
+      <thead>
+      <tr>
+      <th scope="col">Permission</th>
+      <th scope="col">Why</th>
+      </tr>
+      </thead>
+      <tbody><tr>
+      <td>activeTab</td>
+      <td>Temporary access to the tab you use Zimoka on, after you click its icon, menu item or keyboard shortcut</td>
+      </tr>
+      <tr>
+      <td>scripting</td>
+      <td>Runs Zimoka&#39;s own code in that tab for area selection, full-page capture, page annotation, the recording countdown, the color picker, reading selected text and Picture-in-Picture; and the JSON Viewer&#39;s check while it is on</td>
+      </tr>
+      <tr>
+      <td>contextMenus</td>
+      <td>The &quot;Convert case with Zimoka&quot; and &quot;Picture-in-Picture with Zimoka&quot; right-click items</td>
+      </tr>
+      <tr>
+      <td>storage</td>
+      <td>Temporary session state and your settings</td>
+      </tr>
+      <tr>
+      <td>offscreen</td>
+      <td>Lets screen and audio recording continue after the popup closes</td>
+      </tr>
+      <tr>
+      <td>Site access (optional)</td>
+      <td>Asked only when you turn the JSON Viewer on (all sites, removed when you turn it off), or for one site when you allow Picture-in-Picture of a player embedded from that site</td>
+      </tr>
+      </tbody></table>
       </div>
-      <p>The microphone is used only after you turn it on and allow it in Chrome's own permission prompt.</p>
-
+      <p>The microphone is used only after you turn it on and allow it in Chrome&#39;s own permission
+      prompt.</p>
       <h2>Sharing and third parties</h2>
-      <p>Zimoka does not transmit any data off your device, does not sell or share data with third parties, and does not use data for advertising, creditworthiness or any purpose unrelated to its features.</p>
-
+      <p>Zimoka does not transmit any data off your device, does not sell or share data with third
+      parties, and does not use data for advertising, creditworthiness or any purpose unrelated to
+      its features.</p>
       <h2>Limited Use</h2>
-      <p>The use of information received from Chrome APIs by Zimoka adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
-
+      <p>The use of information received from Chrome APIs by Zimoka adheres to the Chrome Web Store
+      User Data Policy, including the Limited Use requirements.</p>
       <h2>Changes</h2>
-      <p>If Zimoka's data handling changes, this policy will be updated and the date above changed.</p>
-
+      <p>If Zimoka&#39;s data handling changes, this policy will be updated and the date above changed.</p>
       <h2>Contact</h2>
-      <p>Questions about this policy: use the developer contact shown on Zimoka's Chrome Web Store listing.</p>
+      <p>Questions about this policy: use the developer contact shown on Zimoka&#39;s Chrome Web Store
+      listing.</p>
     </article>
   </div>
 </main>
