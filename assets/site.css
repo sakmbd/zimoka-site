@@ -132,6 +132,9 @@ h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; padding: 0; list-style: none; }
 .footer-links a { color: var(--muted); text-decoration: none; }
 .footer-links a:hover { color: var(--ink); text-decoration: underline; }
+.footer-copy { margin: 0; }
+.footer-copy a { color: var(--muted); font-weight: 600; text-decoration: none; }
+.footer-copy a:hover { color: var(--ink); text-decoration: underline; }
 
 /* Policy page */
 .policy { padding: 40px 0 64px; }
