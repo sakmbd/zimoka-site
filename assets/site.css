@@ -156,12 +156,12 @@ h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0; }
   .feature { grid-template-columns: 5fr 7fr; gap: 48px; padding: 48px 0; }
   .feature.flip .copy { order: 2; }
   .privacy-grid { grid-template-columns: repeat(2, 1fr); }
-  .site-footer .wrap { grid-template-columns: 1fr auto; align-items: center; }
   .policy article { padding: 40px 48px; }
   section { padding: 80px 0; }
   .demo { padding-top: 32px; }
 }
 @media (min-width: 1024px) {
+  .site-footer .wrap { grid-template-columns: 1fr auto; align-items: center; }
   .privacy-grid { grid-template-columns: repeat(4, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
