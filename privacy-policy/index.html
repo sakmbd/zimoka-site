@@ -53,12 +53,12 @@
   <div class="wrap">
     <article>
       <h1>Zimoka Privacy Policy</h1>
-      <p class="updated">Last updated: 19 December 2026</p>
+      <p class="updated">Last updated: 24 December 2026</p>
 
       <p>Zimoka – Screenshot &amp; Productivity Toolkit (“Zimoka”) is a free Chrome extension that helps you capture, create and reuse screen, page and
       media content: screenshots, page annotation, an image editor, screen and audio recorders,
       audio and video editors, a color picker, a text case converter, a diff checker, a code
-      formatter, a drawing and diagram tool, a Markdown preview, a JSON viewer and
+      formatter, a drawing and diagram tool, a Markdown preview, an accessibility checker, a JSON viewer and
       Picture-in-Picture. This policy explains what data Zimoka handles and what happens to it.</p>
       <h2>Summary</h2>
       <ul>
@@ -136,7 +136,12 @@
       <tr>
       <td>Markdown Preview</td>
       <td>The Markdown you type, paste or open from a file</td>
-      <td>Rendered in the extension&#39;s tab; kept on your device (the extension&#39;s IndexedDB) for 24 hours after your last change so that a reload loses nothing, then deleted; Clear deletes it at once. Images from the web load only when you choose Load images, straight from their sites and with no referrer; your Markdown is never sent</td>
+      <td>Rendered in the extension&#39;s tab; kept on your device (the extension&#39;s IndexedDB) until you delete it with Clear. Images from the web load only when you choose Load images, straight from their sites and with no referrer; your Markdown is never sent</td>
+      </tr>
+      <tr>
+      <td>Accessibility Checker</td>
+      <td>The content of the tab you scan: its structure, texts, styles and address, including frames of the same site, read once each time you start a scan. For the elements with a finding, the report shows their selector and a short piece of their HTML</td>
+      <td>Checked in that tab and shown in the report tab; not stored (closing or reloading the report tab discards it) and not sent. Export JSON and Export HTML save a file on your device only when you click them (see below)</td>
       </tr>
       <tr>
       <td>JSON Viewer</td>
@@ -162,15 +167,24 @@
       <li><strong>Picture-in-Picture for a video player embedded from another site</strong>: <strong>Allow</strong> asks Chrome
       for access to that one site only, so Zimoka can float the player&#39;s video.</li>
       </ul>
+      <p><strong>Exported accessibility reports</strong> are files you may want to share, so Zimoka removes query
+      strings, fragments and sign-in details from the web addresses it finds in them (links within the
+      page stay), and the values of password and hidden fields, CSRF tags and attributes named after a
+      token. A report still names the page (title, host and path) and quotes short pieces of its HTML,
+      which can include texts, names or codes shown on the page or contained in an address&#39;s path.
+      Not everything sensitive can be recognized, so check a report before you share it.</p>
       <h2>Storage and deletion</h2>
+      <p>What you make or save in Zimoka (drawings, Markdown, editor projects and your latest recordings)
+      stays in your browser&#39;s local storage until you delete it; Zimoka does not delete it after a
+      time. Screenshots, and the copies handed to an editor, have their own shorter limits:</p>
       <ul>
       <li><strong>Latest screenshot</strong>: kept until you delete it, take a new screenshot, or open the Capture
       tool after it has expired (30 minutes, or after the browser or extension restarts).</li>
-      <li><strong>Editor copies</strong> (images, audio and video handed to an editor): expire after 24 hours;
-      <strong>Clear Image</strong> deletes an image copy immediately.</li>
-      <li><strong>Markdown Preview draft</strong> (the text in the editor and the opened file&#39;s name): kept for 24
-      hours after your last change so that a reload or a closed tab loses nothing, then deleted
-      (when you next open Markdown Preview); emptying the editor (<strong>Clear</strong>) deletes it at once.</li>
+      <li><strong>Editor copies</strong> (images, audio and video handed to an editor): expire after 24 hours and
+      are deleted when you next hand something to an editor; <strong>Clear Image</strong> deletes an image copy
+      immediately. Edits in the Image Editor are not stored: download or copy the result.</li>
+      <li><strong>Markdown Preview</strong> (the text in the editor and the opened file&#39;s name): kept until you empty
+      the editor (<strong>Clear</strong>) or replace the text. One text is kept, the one changed last.</li>
       <li><strong>Latest screen recording and latest audio recording</strong>: kept until a new recording of the
       same kind replaces it or you delete it in the popup.</li>
       <li><strong>Editor projects</strong> (Audio Editor and Video Editor): kept until you delete them from the
@@ -189,8 +203,12 @@
       closes.</li>
       <li>Removing the extension removes the data Chrome stores for it.</li>
       </ul>
+      <p><strong>Local storage is not a backup.</strong> This data exists only in this browser profile. You can remove
+      it yourself through your browser, the browser may remove it when the device runs low on space, and
+      it can be lost if the device or its storage fails. Zimoka has no copy and cannot restore it, so
+      download or export what you want to keep.</p>
       <p>Files you download or save (PNG, JPEG, WebM, MP4, MP3, WAV, <code>.zimoka</code> project files,
-      <code>.zimoka-drawing.json</code> drawing files, Markdown files and formatted code) and
+      <code>.zimoka-drawing.json</code> drawing files, Markdown files, formatted code and accessibility reports) and
       content you copy are saved by your browser and operating system, not by Zimoka.</p>
       <h2>Permissions</h2>
       <div class="table-scroll">
@@ -207,7 +225,7 @@
       </tr>
       <tr>
       <td>scripting</td>
-      <td>Runs Zimoka&#39;s own code in that tab for area selection, full-page capture, page annotation, the recording countdown, the color picker, reading selected text and Picture-in-Picture; and the JSON Viewer&#39;s check while it is on</td>
+      <td>Runs Zimoka&#39;s own code in that tab for area selection, full-page capture, page annotation, the recording countdown, the color picker, reading selected text, Picture-in-Picture and the Accessibility Checker (the scan, and showing an element on the page when you ask); and the JSON Viewer&#39;s check while it is on</td>
       </tr>
       <tr>
       <td>contextMenus</td>
