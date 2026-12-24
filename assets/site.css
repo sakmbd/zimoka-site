@@ -104,6 +104,7 @@ h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0; }
 .feature li { display: flex; gap: 12px; align-items: flex-start; }
 .feature li::before { content: ''; flex: none; width: 8px; height: 8px; margin-top: 9px; transform: rotate(45deg); border-radius: 1.5px; background: var(--indigo); }
 .feature li:nth-child(even)::before { background: var(--amber-2); }
+.shot-pair { display: grid; gap: 28px; }
 .shot { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); background: #fff; }
 
 .privacy { background: var(--ink); color: #e4e7ec; }
@@ -150,6 +151,18 @@ h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0; }
 .policy th { color: var(--ink); background: var(--bg); }
 .policy td { color: var(--muted); }
 
+.scroll-top { position: fixed; right: 16px; bottom: 16px; z-index: 6; display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px); box-shadow: 0 12px 28px -12px rgba(40, 30, 120, 0.35), 0 2px 6px rgba(15, 18, 34, 0.08); color: var(--indigo); cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(16px) scale(0.85); transition: opacity 0.3s ease, visibility 0.3s, transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.25s ease, color 0.25s ease; }
+.scroll-top.is-visible { opacity: 1; visibility: visible; transform: none; }
+.scroll-top:hover { background: var(--indigo); color: #fff; }
+.scroll-top.is-visible:hover { transform: translateY(-3px); }
+.scroll-top:focus-visible { border-radius: 50%; }
+.scroll-top-ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke-width: 2.5; }
+.scroll-top-track { stroke: var(--line); }
+.scroll-top-progress { stroke: var(--indigo); stroke-linecap: round; }
+.scroll-top:hover .scroll-top-track { stroke: transparent; }
+.scroll-top:hover .scroll-top-progress { stroke: rgba(255, 255, 255, 0.55); }
+.scroll-top-icon { position: relative; }
+
 @media (min-width: 760px) {
   .nav { display: flex; }
   .header-actions .long-label { display: inline; }
@@ -158,6 +171,8 @@ h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0; }
   .hero-shot { max-width: 440px; margin: 0 0 0 auto; }
   .feature { grid-template-columns: 5fr 7fr; gap: 48px; padding: 48px 0; }
   .feature.flip .copy { order: 2; }
+  .scroll-top { right: 28px; bottom: 28px; width: 52px; height: 52px; }
+  .shot-pair { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; gap: 24px; }
   .privacy-grid { grid-template-columns: repeat(2, 1fr); }
   .policy article { padding: 40px 48px; }
   section { padding: 80px 0; }
@@ -167,4 +182,7 @@ h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0; }
   .site-footer .wrap { grid-template-columns: 1fr auto; align-items: center; }
   .privacy-grid { grid-template-columns: repeat(4, 1fr); }
 }
+/* Room for the "Back to top" button next to the footer links. */
+@media (max-width: 759px) { .site-footer { padding-bottom: 76px; } }
+@media (min-width: 1024px) and (max-width: 1300px) { .site-footer .wrap { padding-right: 100px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

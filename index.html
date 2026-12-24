@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zimoka – Screenshot &amp; Productivity Toolkit | Free Chrome Extension</title>
-<meta name="description" content="Free Chrome extension for screenshots, screen and audio recording, image, audio and video editing, a code formatter, diagrams, Markdown and Picture-in-Picture.">
+<meta name="description" content="Free Chrome extension for screenshots, screen and audio recording, media editing, code formatting, diagrams, Markdown, accessibility checks and more.">
 <link rel="canonical" href="https://zimoka.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -16,14 +16,14 @@
 <meta property="og:description" content="Small tools. Big productivity. Screenshots, screen and audio recording, media editing, developer tools, diagrams and Picture-in-Picture in one free Chrome extension.">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://zimoka.com/">
-<meta property="og:image" content="https://zimoka.com/assets/img/01-zimoka-overview.png">
+<meta property="og:image" content="https://zimoka.com/assets/img/01-zimoka-overview-v1.6.0.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="800">
 <meta property="og:image:alt" content="The Zimoka popup with the Capture, Color and More Tools sections">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Zimoka – Screenshot &amp; Productivity Toolkit">
 <meta name="twitter:description" content="Small tools. Big productivity. Screenshots, screen and audio recording, media editing, developer tools, diagrams and Picture-in-Picture in one free Chrome extension.">
-<meta name="twitter:image" content="https://zimoka.com/assets/img/01-zimoka-overview.png">
+<meta name="twitter:image" content="https://zimoka.com/assets/img/01-zimoka-overview-v1.6.0.png">
 <meta name="twitter:image:alt" content="The Zimoka popup with the Capture, Color and More Tools sections">
 <meta name="application-name" content="Zimoka">
 <link rel="preload" href="assets/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -47,12 +47,12 @@
       "@id": "https://zimoka.com/#app",
       "name": "Zimoka – Screenshot & Productivity Toolkit",
       "alternateName": ["Zimoka", "Zimoka Chrome Extension"],
-      "description": "A free Chrome extension that helps you capture, create and reuse screen, page and media content: visible-area, selected-area and full-page screenshots, live page annotation, an image editor with annotation, highlight and blur tools, screen and audio recorders, audio and video editors, a color picker, a text case converter, a diff checker, a code formatter, a drawing and diagram editor, a Markdown preview, an optional JSON viewer and Picture-in-Picture.",
+      "description": "A free Chrome extension that helps you capture, create and reuse screen, page and media content: visible-area, selected-area and full-page screenshots, live page annotation, an image editor with annotation, highlight and blur tools, screen and audio recorders, audio and video editors, a color picker, a text case converter, a diff checker, a code formatter, a drawing and diagram editor, a Markdown preview, an accessibility checker, an optional JSON viewer and Picture-in-Picture.",
       "applicationCategory": "ProductivityApplication",
       "applicationSubCategory": "Browser extension",
       "operatingSystem": "Chrome",
       "browserRequirements": "Requires Google Chrome",
-      "softwareVersion": "1.5.0",
+      "softwareVersion": "1.6.0",
       "featureList": [
         "Screenshot Capture: visible area, selected area and full page",
         "Annotate Page: draw on the live web page before capturing it",
@@ -67,19 +67,21 @@
         "Formatter: HTML, JSON and JavaScript",
         "Draw: sketches and diagrams with shapes, connectors, layers and images",
         "Markdown Preview: live preview side by side",
+        "Accessibility Checker: automated WCAG 2.2 A and AA checks of one page, with JSON and HTML reports",
         "JSON Viewer (optional): API responses as a collapsible tree",
         "Picture-in-Picture: float a page's video from the popup, a shortcut or the video menu"
       ],
       "url": "https://chromewebstore.google.com/detail/jkehbmbghegdemomfhkcbdddpibnjppe",
       "installUrl": "https://chromewebstore.google.com/detail/jkehbmbghegdemomfhkcbdddpibnjppe",
-      "image": "https://zimoka.com/assets/img/01-zimoka-overview.png",
+      "image": "https://zimoka.com/assets/img/01-zimoka-overview-v1.6.0.png",
       "screenshot": [
         "https://zimoka.com/assets/img/02-screenshot-capture.png",
         "https://zimoka.com/assets/img/03-image-editor.png",
         "https://zimoka.com/assets/img/04-screen-recorder.png",
         "https://zimoka.com/assets/img/08-developer-tools.png",
         "https://zimoka.com/assets/img/09-draw-markdown.png",
-        "https://zimoka.com/assets/img/10-color-picture-in-picture.png"
+        "https://zimoka.com/assets/img/10-color-picture-in-picture-v1.6.0.png",
+        "https://zimoka.com/assets/img/12-accessibility-report.png"
       ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "isAccessibleForFree": true,
@@ -124,18 +126,18 @@
       <div>
       <p class="eyebrow"><span class="spark" aria-hidden="true"></span>Free Chrome Extension</p>
       <h1 id="hero-title"><span class="h1-brand">Zimoka – Screenshot &amp; Productivity Toolkit</span>Small tools.<br><em>Big productivity.</em></h1>
-      <p class="lead">Zimoka is a free productivity extension for Chrome that helps you capture, create and reuse screen, page and media content. Take full-page screenshots, draw on a live web page, annotate and blur images, record your screen or your voice, edit audio and video, pick colors, convert text case, compare and format code, draw diagrams, preview Markdown, read JSON API responses and float videos in Picture-in-Picture, all from one toolbar icon.</p>
+      <p class="lead">Zimoka is a free productivity extension for Chrome that helps you capture, create and reuse screen, page and media content. Take full-page screenshots, draw on a live web page, annotate and blur images, record your screen or your voice, edit audio and video, pick colors, convert text case, compare and format code, draw diagrams, preview Markdown, check a page's accessibility, read JSON API responses and float videos in Picture-in-Picture, all from one toolbar icon.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/jkehbmbghegdemomfhkcbdddpibnjppe" rel="noopener">Add to Chrome – it's free</a>
         <a class="btn btn-ghost btn-web-lg" href="https://apps.zimoka.com/" target="_blank" rel="noopener"><span>Try it on the web<span class="sr-only"> (opens in a new tab)</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
       <p class="note">Free. No ads. No premium plans. No account.</p>
       <ul class="chips" aria-label="Included tools">
-        <li>Screenshot Capture</li><li>Annotate Page</li><li>Image Editor</li><li>Screen Recorder</li><li>Audio Recorder</li><li>Audio Editor</li><li>Video Editor</li><li>Color Picker</li><li>Text Case Converter</li><li>Diff Checker</li><li>Formatter</li><li>Draw</li><li>Markdown Preview</li><li>JSON Viewer</li><li>Picture-in-Picture</li>
+        <li>Screenshot Capture</li><li>Annotate Page</li><li>Image Editor</li><li>Screen Recorder</li><li>Audio Recorder</li><li>Audio Editor</li><li>Video Editor</li><li>Color Picker</li><li>Text Case Converter</li><li>Diff Checker</li><li>Formatter</li><li>Draw</li><li>Markdown Preview</li><li>Accessibility Checker</li><li>JSON Viewer</li><li>Picture-in-Picture</li>
       </ul>
       </div>
       <div class="hero-shot">
-        <img src="assets/img/popup-capture.png" width="1100" height="1200" fetchpriority="high" alt="The Zimoka popup: the Capture, Color, Text and More Tools sections, the four capture actions Visible Area, Selected Area, Full Page and Annotate Page, the latest screenshot with Download, Copy, Open in Editor, Recapture and Delete, and the Image Editor, Audio Recorder and Screen Recorder rows">
+        <img src="assets/img/popup-capture-v1.6.0.png" width="1100" height="1170" fetchpriority="high" alt="The Zimoka popup: the Capture, Color, Text and More Tools sections, the four capture actions Visible Area, Selected Area, Full Page and Annotate Page, the latest screenshot with Download, Copy, Open in Editor, Recapture and Delete, and the Image Editor, Audio Recorder and Screen Recorder rows">
       </div>
     </div>
   </section>
@@ -145,21 +147,21 @@
       <div class="section-head">
         <p class="eyebrow"><span class="spark" aria-hidden="true"></span>Product demo</p>
         <h2 id="demo-title">See Zimoka in <em>Action</em></h2>
-        <p>Watch the complete product demo: screenshots, page annotation, the editors and recorders, and the new Formatter, Draw, Markdown Preview, JSON Viewer and Picture-in-Picture, in about three minutes.</p>
+        <p>Watch the complete product demo: screenshots, page annotation, the editors and recorders, the new Accessibility Checker, and the Formatter, Draw, Markdown Preview, JSON Viewer and Picture-in-Picture, in about three minutes.</p>
       </div>
       <div class="demo-video">
-        <iframe src="https://www.youtube-nocookie.com/embed/iyFZJxlOnwg?rel=0" title="Zimoka 1.5.0 product demo video" width="1280" height="720" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/iGpZ9BVdWCQ?rel=0" title="Zimoka 1.6.0 product demo video" width="1280" height="720" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      <p class="demo-note">Prefer YouTube? <a href="https://www.youtube.com/watch?v=iyFZJxlOnwg" rel="noopener">Watch the demo on YouTube</a>.</p>
+      <p class="demo-note">Prefer YouTube? <a href="https://www.youtube.com/watch?v=iGpZ9BVdWCQ" rel="noopener">Watch the demo on YouTube</a>.</p>
     </div>
   </section>
 
   <section id="features" aria-labelledby="features-title">
     <div class="wrap">
       <div class="section-head section-head-wide">
-        <p class="eyebrow"><span class="spark" aria-hidden="true"></span>Fifteen tools, one icon</p>
+        <p class="eyebrow"><span class="spark" aria-hidden="true"></span>Sixteen tools, one icon</p>
         <h2 id="features-title">Everything for the <em>small jobs</em> you do every day.</h2>
-        <p>Zimoka puts screenshots, page annotation, an image editor, screen and audio recorders, audio and video editors, a color picker, a text converter, a diff checker, a code formatter, a drawing tool, a Markdown preview, a JSON viewer and Picture-in-Picture behind one Chrome toolbar icon. Click it and choose Capture, Color, Text or More Tools. Everything runs in your browser.</p>
+        <p>Zimoka puts screenshots, page annotation, an image editor, screen and audio recorders, audio and video editors, a color picker, a text converter, a diff checker, a code formatter, a drawing tool, a Markdown preview, an accessibility checker, a JSON viewer and Picture-in-Picture behind one Chrome toolbar icon. Click it and choose Capture, Color, Text or More Tools. Everything runs in your browser.</p>
       </div>
 
       <article class="feature" id="screenshot-capture">
@@ -173,7 +175,7 @@
             <li><span>Download as PNG or JPEG, copy to the clipboard, open it in the Image Editor, recapture or delete it from the popup.</span></li>
           </ul>
         </div>
-        <div class="shot"><img src="assets/img/01-zimoka-overview.png" width="1280" height="800" loading="lazy" alt="Three Zimoka popups: Capture with Visible Area, Selected Area, Full Page and Annotate Page and the latest screenshot, More Tools with Diff Checker, Formatter, Draw, Markdown Preview, Picture-in-Picture and the JSON Viewer switch, and Color with a picked color"></div>
+        <div class="shot"><img src="assets/img/01-zimoka-overview-v1.6.0.png" width="1280" height="800" loading="lazy" alt="Three Zimoka popups: Capture with Visible Area, Selected Area, Full Page and Annotate Page and the latest screenshot, More Tools with Draw, Accessibility Checker, Diff Checker, Markdown Preview, Formatter, Picture-in-Picture and the JSON Viewer switch, and Color with a picked color"></div>
       </article>
 
       <article class="feature flip" id="annotate-page">
@@ -261,7 +263,7 @@
             <li><span>Works on web pages, photos and other apps (Chrome 95 or later).</span></li>
           </ul>
         </div>
-        <div class="shot"><img src="assets/img/10-color-picture-in-picture.png" width="1280" height="800" loading="lazy" alt="Zimoka Color Picker with a picked color as HEX, RGB and HSL, and a video floating in Chrome&#39;s Picture-in-Picture window over the Markdown Preview"></div>
+        <div class="shot"><img src="assets/img/10-color-picture-in-picture-v1.6.0.png" width="1280" height="800" loading="lazy" alt="Zimoka Color Picker with a picked color as HEX, RGB and HSL, and a video floating in Chrome&#39;s Picture-in-Picture window over the Markdown Preview"></div>
       </article>
 
       <article class="feature flip" id="text-case-converter">
@@ -275,7 +277,7 @@
             <li><span>Select text on a web page, right-click and choose "Convert case with Zimoka".</span></li>
           </ul>
         </div>
-        <div class="shot"><img src="assets/img/11-text-case-converter.png" width="1280" height="800" loading="lazy" alt="The Zimoka Text Case Converter popup with weekly active teams report converted to camelCase, the nine case buttons, Remove Extra Spaces and Copy to Clipboard, over a report page"></div>
+        <div class="shot"><img src="assets/img/11-text-case-converter-v1.6.0.png" width="1280" height="800" loading="lazy" alt="The Zimoka Text Case Converter popup with weekly active teams report converted to camelCase, the nine case buttons, Remove Extra Spaces and Copy to Clipboard, over a report page"></div>
       </article>
 
       <article class="feature" id="diff-checker">
@@ -340,7 +342,7 @@
           <ul>
             <li><span>Headings, lists, task lists, tables, code blocks, links, images and quotes.</span></li>
             <li><span>Split, Editor or Preview layout, with a draggable divider that is remembered.</span></li>
-            <li><span>Upload or download .md files (up to 2 MB), copy the source, clear with undo.</span></li>
+            <li><span>Upload or download .md files (up to 2 MB), copy the source, clear with undo. Your text stays in your browser until you clear it.</span></li>
             <li><span>Safe by design: HTML is sanitized and images from the web load only when you choose Load images.</span></li>
           </ul>
         </div>
@@ -357,8 +359,37 @@
             <li><span>Playback continues where it was. Works with videos Chrome allows to float; some sites turn it off for their players.</span></li>
           </ul>
         </div>
-        <div class="shot"><img src="assets/img/10-color-picture-in-picture.png" width="1280" height="800" loading="lazy" alt="A video floating in Chrome&#39;s Picture-in-Picture window while the Zimoka Markdown Preview is open, next to the Zimoka Color Picker"></div>
-      </article>
+        <div class="shot"><img src="assets/img/10-color-picture-in-picture-v1.6.0.png" width="1280" height="800" loading="lazy" alt="A video floating in Chrome&#39;s Picture-in-Picture window while the Zimoka Markdown Preview is open, next to the Zimoka Color Picker"></div>
+        </article>
+
+        <article class="feature" id="accessibility-checker">
+          <div class="copy">
+            <h3>Accessibility Checker</h3>
+            <p>The Accessibility Checker, in More Tools, runs automated checks for WCAG 2.2 Level A and AA on the page you are on, explains each issue and helps you find it on the page.</p>
+            <ul>
+              <li><span>Starts only when you click Start scan and runs in your browser with the open-source engine axe-core; the page is not sent anywhere.</span></li>
+              <li><span>Issues with their severity, why they matter and how to fix them, plus separate lists of what needs review and what passed.</span></li>
+              <li><span>"Show on page" outlines the affected element on the original page.</span></li>
+              <li><span>Best-practice checks are optional and off by default.</span></li>
+              <li><span>Export the report as JSON or as a printable HTML file; to get a PDF, use your browser's print dialog.</span></li>
+            </ul>
+          </div>
+          <div class="shot"><img src="assets/img/12-accessibility-report.png" width="1280" height="800" loading="lazy" alt="An Accessibility Checker report for a demo page: 4 WCAG issues, 7 elements with issues, 1 rule that needs review, 16 passed rules, issues by severity, the Best practices switch turned off, and the Export HTML and Export JSON buttons"></div>
+          <div class="copy">
+            <h4>What to know about the results</h4>
+            <ul>
+              <li><span>Automated checks find only some accessibility problems. A page with no issues found may still not meet WCAG, so test by hand too, or ask an expert.</span></li>
+              <li><span>It checks one page at a time. It does not crawl a website, and it gives no score.</span></li>
+              <li><span>Frames of the same site and open shadow roots are included. Frames from other sites and closed shadow roots cannot be checked.</span></li>
+              <li><span>Exports leave out query strings, fragments and the values of password and token fields, but can still quote text from the page. Check a report before you share it.</span></li>
+            </ul>
+          </div>
+          <div class="shot"><img src="assets/img/13-accessibility-issue-details.png" width="1280" height="800" loading="lazy" alt="An open critical issue, Images must have alternative text: what was checked, why it matters, how to fix it, WCAG 1.1.1, and the affected element with Show on page and Copy selector"></div>
+          <div class="shot-pair">
+            <div class="shot"><img src="assets/img/14-accessibility-show-on-page.png" width="1280" height="800" loading="lazy" alt="Show on page: the image without alternative text is outlined in red on the original demo page, with a Back to report button"></div>
+            <div class="shot"><img src="assets/img/15-more-tools.png" width="1280" height="800" loading="lazy" alt="The More Tools section of the Zimoka popup: Draw, Accessibility Checker, Diff Checker, Markdown Preview, Formatter, Picture-in-Picture and Beautify JSON API responses"></div>
+          </div>
+        </article>
     </div>
   </section>
 
@@ -370,10 +401,10 @@
         <p>Zimoka processes everything locally. Read the full <a href="privacy-policy/">privacy policy</a>.</p>
       </div>
       <div class="privacy-grid">
-        <div class="privacy-card"><h3>No uploads</h3><p>Screenshots, recordings, edited media, compared and formatted code, Markdown, drawings and JSON responses are not sent to any server.</p></div>
+        <div class="privacy-card"><h3>No uploads</h3><p>Screenshots, recordings, edited media, compared and formatted code, Markdown, drawings, JSON responses and pages checked for accessibility are not sent to any server.</p></div>
         <div class="privacy-card"><h3>No tracking</h3><p>No analytics, no ads and no account.</p></div>
         <div class="privacy-card"><h3>Only when you ask</h3><p>Zimoka gets temporary access to a page only after you use its icon, right-click menu item or keyboard shortcut there. The optional JSON Viewer asks Chrome for site access only when you turn it on.</p></div>
-        <div class="privacy-card"><h3>Stored on your device</h3><p>Screenshots, recordings, editor projects and drawings are stored only on your device, and you can delete them at any time; editor copies expire after 24 hours.</p></div>
+        <div class="privacy-card"><h3>Stored on your device</h3><p>Drawings, Markdown, editor projects and your latest recordings stay on your device until you delete them. The latest screenshot expires after 30 minutes and editor copies after 24 hours. Local storage is not a backup, so export what you want to keep.</p></div>
       </div>
     </div>
   </section>
@@ -385,9 +416,9 @@
         <h2 id="faq-title">Questions and answers</h2>
       </div>
       <div class="faq">
-        <details><summary>What is Zimoka?</summary><p>Zimoka – Screenshot &amp; Productivity Toolkit is a free Chrome extension that helps you capture, create and reuse screen, page and media content. It combines Screenshot Capture, Annotate Page, an Image Editor, a Screen Recorder, an Audio Recorder, an Audio Editor, a Video Editor, a Color Picker, a Text Case Converter, a Diff Checker, a Formatter, Draw, Markdown Preview, an optional JSON Viewer and Picture-in-Picture in one toolbar icon.</p></details>
+        <details><summary>What is Zimoka?</summary><p>Zimoka – Screenshot &amp; Productivity Toolkit is a free Chrome extension that helps you capture, create and reuse screen, page and media content. It combines Screenshot Capture, Annotate Page, an Image Editor, a Screen Recorder, an Audio Recorder, an Audio Editor, a Video Editor, a Color Picker, a Text Case Converter, a Diff Checker, a Formatter, Draw, Markdown Preview, an Accessibility Checker, an optional JSON Viewer and Picture-in-Picture in one toolbar icon.</p></details>
         <details><summary>Where can I install Zimoka?</summary><p>Zimoka is available for Google Chrome from the <a href="https://chromewebstore.google.com/detail/jkehbmbghegdemomfhkcbdddpibnjppe" rel="noopener">Zimoka page on the Chrome Web Store</a>.</p></details>
-        <details><summary>Can I use Zimoka without installing it?</summary><p>Yes, for many tools. <a href="https://apps.zimoka.com/" target="_blank" rel="noopener">Zimoka on the web<span class="sr-only"> (opens in a new tab)</span></a> at apps.zimoka.com runs Draw, the Image Editor, the Audio Editor, the Video Editor, Markdown Preview, the Diff Checker, the Text Converter and the Formatter in your browser, without installing anything. Screenshot Capture, Annotate Page, the Screen Recorder, the Audio Recorder, the Color Picker, the JSON Viewer and Picture-in-Picture need the Chrome extension.</p></details>
+        <details><summary>Can I use Zimoka without installing it?</summary><p>Yes, for many tools. <a href="https://apps.zimoka.com/" target="_blank" rel="noopener">Zimoka on the web<span class="sr-only"> (opens in a new tab)</span></a> at apps.zimoka.com runs Draw, the Image Editor, the Audio Editor, the Video Editor, Markdown Preview, the Diff Checker, the Text Converter and the Formatter in your browser, without installing anything. Screenshot Capture, Annotate Page, the Screen Recorder, the Audio Recorder, the Color Picker, the Accessibility Checker, the JSON Viewer and Picture-in-Picture need the Chrome extension.</p></details>
         <details><summary>Is Zimoka free?</summary><p>Yes. Zimoka is free, with no premium plan, no locked features, no watermarks, no ads and no account.</p></details>
         <details><summary>Can Zimoka capture a full web page?</summary><p>Yes. Full Page mode scrolls the page and stitches it into one image. It also works on pages that scroll inside an inner panel. Captures stop at 30,000 pixels in height.</p></details>
         <details><summary>Can I draw on a web page before capturing it?</summary><p>Yes. Annotate Page lets you draw on the live page with a pen, highlighter, arrows, rectangles, ellipses, text, numbered step markers and blur. Click Done to capture it and open it in the Image Editor, where your marks stay editable.</p></details>
@@ -401,12 +432,13 @@
         <details><summary>Can I compare two versions of a text?</summary><p>Yes. The Diff Checker in More Tools compares two texts – prose, code or JSON – line by line, side by side or inline, and can ignore whitespace or letter case.</p></details>
         <details><summary>Can I format HTML, JSON or JavaScript?</summary><p>Yes. The Formatter in More Tools formats HTML, JSON and JavaScript, shows errors with their line and column, and can turn JSON into a Python literal. It does not format Python code.</p></details>
         <details><summary>Can I draw diagrams and flowcharts?</summary><p>Yes. Draw has a shape library, connectors that follow the shapes, text, layers, grouping, alignment, your own images, Presentation Mode and Lock all. Drawings save automatically in your browser and export as PNG or as a drawing file.</p></details>
-        <details><summary>Can I preview Markdown?</summary><p>Yes. Markdown Preview shows the editor and the rendered result side by side with a draggable divider; open or download .md files and copy the source. Web images load only when you choose Load images, and HTML is sanitized.</p></details>
+        <details><summary>Can I preview Markdown?</summary><p>Yes. Markdown Preview shows the editor and the rendered result side by side with a draggable divider; open or download .md files and copy the source. Your text stays in your browser until you clear it. Web images load only when you choose Load images, and HTML is sanitized.</p></details>
+          <details><summary>Can Zimoka check the accessibility of a web page?</summary><p>Yes. The Accessibility Checker in More Tools runs automated checks for WCAG 2.2 Level A and AA on the page you are on, explains each issue, shows the element on the page and exports the report as JSON or HTML. Automated checks find only some problems, so a page with no issues found may still not meet WCAG requirements. The check runs in your browser; nothing is uploaded.</p></details>
         <details><summary>Can Zimoka show JSON API responses as a tree?</summary><p>Yes, when you turn on "Beautify JSON API responses" in More Tools. It is off by default; Chrome asks for site access when you turn it on, and turning it off removes the access.</p></details>
         <details><summary>Can Zimoka play a video in Picture-in-Picture?</summary><p>Yes. From More Tools, with Alt+Shift+V or from the right-click menu of a video, Zimoka floats the page's video in Chrome's own Picture-in-Picture window. With several videos on a page, you choose one.</p></details>
         <details><summary>Which text case formats are supported?</summary><p>Sentence case, lower case, UPPER CASE, Capitalized Case, camelCase, PascalCase, snake_case, kebab-case and CONSTANT_CASE.</p></details>
-        <details><summary>Does Zimoka upload my screenshots or recordings?</summary><p>No. Screenshots, recordings, edited media, compared and formatted text, Markdown, drawings and JSON responses are processed in your browser. Zimoka has no analytics, tracking or advertising code.</p></details>
-        <details><summary>Where are screenshots, recordings and projects stored?</summary><p>Locally, in the extension's own storage in your Chrome profile. The latest screenshot expires after 30 minutes; editor copies expire after 24 hours; the latest screen and audio recordings stay until a new recording replaces them or you delete them; editor projects and drawings stay until you delete them.</p></details>
+        <details><summary>Does Zimoka upload my screenshots or recordings?</summary><p>No. Screenshots, recordings, edited media, compared and formatted text, Markdown, drawings, JSON responses and pages checked for accessibility are processed in your browser. Zimoka has no analytics, tracking or advertising code.</p></details>
+        <details><summary>Where are screenshots, recordings and projects stored?</summary><p>Locally, in the extension's own storage in your Chrome profile. The latest screenshot expires after 30 minutes or when the browser restarts; editor copies expire after 24 hours; the latest screen and audio recordings stay until a new recording replaces them or you delete them; editor projects, drawings and your Markdown text stay until you delete them. This is local browser storage, not a backup: clearing browser data, removing the extension or low disk space can remove it, so export or download what you want to keep.</p></details>
         <details><summary>Are there pages Zimoka cannot work on?</summary><p>Yes. Extensions cannot run on built-in Chrome pages or the Chrome Web Store, so some tools are limited there.</p></details>
       </div>
     </div>
@@ -416,7 +448,7 @@
     <div class="wrap">
       <h2 id="cta-title">Get Zimoka for <em>Chrome</em></h2>
       <p class="lead" style="margin-left:auto;margin-right:auto">Zimoka – Screenshot &amp; Productivity Toolkit: small tools, big productivity.</p>
-      <p class="lead" style="margin-left:auto;margin-right:auto">Fifteen small tools behind one icon. Free, with no ads and no account.</p>
+      <p class="lead" style="margin-left:auto;margin-right:auto">Sixteen small tools behind one icon. Free, with no ads and no account.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/jkehbmbghegdemomfhkcbdddpibnjppe" rel="noopener">Add Zimoka to Chrome</a>
         <a class="btn btn-ghost btn-web-lg" href="https://apps.zimoka.com/" target="_blank" rel="noopener"><span>Try it on the web<span class="sr-only"> (opens in a new tab)</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -437,5 +469,6 @@
     </ul>
   </div>
 </footer>
+<script src="assets/scroll-top.js" defer></script>
 </body>
 </html>
